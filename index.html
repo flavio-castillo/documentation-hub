@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Documentation Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Documentation Hub</h1>
+
+  <input id="search" placeholder="Search documents...">
+
+  <select id="filter">
+    <option value="all">All</option>
+    <option value="WI">Work Instructions</option>
+    <option value="IR">Inspection Reports</option>
+    <option value="SOP">SOPs</option>
+  </select>
+</header>
+
+<div class="container">
+
+  <div id="list"></div>
+
+  <div class="viewer">
+    <h2 id="title">Select a document</h2>
+
+    <iframe id="pdf" src=""></iframe>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
